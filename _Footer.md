@@ -1,0 +1,1 @@
+![https://globalhealthtricks.com](https://globalhealthtricks.com)
